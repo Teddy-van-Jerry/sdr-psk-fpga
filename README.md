@@ -50,7 +50,7 @@ You can explore details of implementations in [the report](https://go.wqzhao.org
 - [`waveforms`](waveforms): Waveform Configuration Files
 
 ## Further Readings
-- [**SORU**](https://github.com/siderix/soru) (Siderix O-RU): An Open-Source 5G O-RU on RFSoC Compiled with Siderix
+- [**SORU**](https://github.com/siderix/soru) (Siderix O-RU): An Open-Source 5G O-RU on RFSoC Compiled with Siderix [[Paper](https://arxiv.org/abs/2612.09502)] [[GitHub](https://github.com/siderix/soru)]
 - [**`ip-doc` LaTeX Template**](https://github.com/Teddy-van-Jerry/ip-doc): Document LaTeX elegantly in LaTeX.
 - [**FLAMES HLS Library**](https://flames.autohdw.com): Flexible Linear Algebra with Matrix-Empowered Synthesis (for Vitis HLS) [[Paper at IEEE](https://ieeexplore.ieee.org/document/10437992)] [[Paper PDF](https://wqzhao.org/assets/zhao2024flexible.pdf)] [[GitHub](https://github.com/autohdw/flames)]
 - [**Enhancing mmWave Radar Sensing Using a Phased-MIMO Architecture**](https://dl.acm.org/doi/abs/10.1145/3643832.3661865): Analog and Digital Radar Using Phased-MIMO at 60 GHz [[Paper at ACM](https://dl.acm.org/doi/abs/10.1145/3643832.3661865)] [[Paper PDF](https://dl.acm.org/doi/pdf/10.1145/3643832.3661865)]
